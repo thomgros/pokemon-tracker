@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:24:47.888Z",
+  "generatedAt": "2026-12-09T18:52:06.721Z",
   "count": 120,
   "cards": {
     "1": {
@@ -9,7 +9,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
-      "ts": 1796747005071,
+      "ts": 1796842242281,
       "history": [
         {
           "t": "2026-11-04",
@@ -150,6 +150,10 @@
         {
           "t": "2026-12-08",
           "raw": 302.13
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 302.13
         }
       ]
     },
@@ -160,7 +164,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-charizard-4",
-      "ts": 1796747005798,
+      "ts": 1796842243515,
       "history": [
         {
           "t": "2026-11-04",
@@ -301,17 +305,21 @@
         {
           "t": "2026-12-08",
           "raw": 176.17
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 176.17
         }
       ]
     },
     "4": {
-      "raw": 104.19,
+      "raw": 112.24,
       "psa9": 109.55,
       "psa10": 132.02,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-champion%27s-path/charizard-vmax-74",
-      "ts": 1796747006785,
+      "ts": 1796842244358,
       "history": [
         {
           "t": "2026-11-30",
@@ -348,6 +356,10 @@
         {
           "t": "2026-12-08",
           "raw": 104.19
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 112.24
         }
       ]
     },
@@ -358,7 +370,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/mewtwo-10",
-      "ts": 1796747007605,
+      "ts": 1796842245515,
       "history": [
         {
           "t": "2026-11-04",
@@ -498,6 +510,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 22.49
+        },
+        {
+          "t": "2026-12-09",
           "raw": 22.49
         }
       ]
@@ -509,7 +525,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-paldea-evolved/chi-yu-ex-259",
-      "ts": 1796747008358,
+      "ts": 1796842246699,
       "history": [
         {
           "t": "2026-11-21",
@@ -582,17 +598,21 @@
         {
           "t": "2026-12-08",
           "raw": 36.8
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 36.8
         }
       ]
     },
     "18": {
-      "raw": 128.8,
-      "psa9": 354.2,
-      "psa10": 572.18,
+      "raw": 133.69,
+      "psa9": 332.58,
+      "psa10": 505.08,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-southern-islands/togepi-4",
-      "ts": 1796747009217,
+      "ts": 1796842247352,
       "history": [
         {
           "t": "2026-11-04",
@@ -733,6 +753,10 @@
         {
           "t": "2026-12-08",
           "raw": 128.8
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 133.69
         }
       ]
     },
@@ -743,7 +767,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-southern-islands/ledyba-7",
-      "ts": 1796747009986,
+      "ts": 1796842248907,
       "history": [
         {
           "t": "2026-11-21",
@@ -816,17 +840,21 @@
         {
           "t": "2026-12-08",
           "raw": 43.01
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 43.01
         }
       ]
     },
     "20": {
-      "raw": 69.92,
+      "raw": 65.05,
       "psa9": 138,
-      "psa10": 252.12,
+      "psa10": 257.6,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-southern-islands/vileplume-17",
-      "ts": 1796747011023,
+      "ts": 1796842250061,
       "history": [
         {
           "t": "2026-12-06",
@@ -839,6 +867,10 @@
         {
           "t": "2026-12-08",
           "raw": 69.92
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 65.05
         }
       ]
     },
@@ -849,7 +881,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-flashfire/charizard-ex-100",
-      "ts": 1796747012434,
+      "ts": 1796842251571,
       "history": [
         {
           "t": "2026-11-20",
@@ -926,20 +958,21 @@
         {
           "t": "2026-12-08",
           "raw": 146.73
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 146.73
         }
       ]
     },
     "22": {
-      "raw": 13.41,
-      "psa9": 45.54,
-      "psa10": 85.91,
+      "raw": 14.59,
+      "psa9": 45.08,
+      "psa10": 87.86,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/chansey-3",
-      "ts": 1796747013529,
-      "cm": 36.09,
-      "tcg": 51.96,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-3",
+      "ts": 1796842252907,
       "history": [
         {
           "t": "2026-11-04",
@@ -1080,6 +1113,10 @@
         {
           "t": "2026-12-08",
           "raw": 13.41
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 14.59
         }
       ]
     },
@@ -1090,7 +1127,9 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/hitmonchan-7",
-      "ts": 1796747024273,
+      "ts": 1796842256221,
+      "tcg": 16.87,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-7",
       "history": [
         {
           "t": "2026-11-04",
@@ -1231,6 +1270,10 @@
         {
           "t": "2026-12-08",
           "raw": 10.35
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 10.35
         }
       ]
     },
@@ -1241,7 +1284,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/gyarados-6",
-      "ts": 1796747027542,
+      "ts": 1796842259971,
       "history": [
         {
           "t": "2026-11-04",
@@ -1381,6 +1424,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 18.37
+        },
+        {
+          "t": "2026-12-09",
           "raw": 18.37
         }
       ]
@@ -1392,7 +1439,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/ninetales-12",
-      "ts": 1796747030858,
+      "ts": 1796842263704,
       "history": [
         {
           "t": "2026-11-04",
@@ -1532,18 +1579,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 12.6
+        },
+        {
+          "t": "2026-12-09",
           "raw": 12.6
         }
       ]
     },
     "26": {
-      "raw": 16.66,
+      "raw": 14.24,
       "psa9": 44.16,
-      "psa10": 58.67,
+      "psa10": 62.56,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/clefable-1",
-      "ts": 1796747034046,
+      "ts": 1796842267879,
       "history": [
         {
           "t": "2026-11-04",
@@ -1684,6 +1735,10 @@
         {
           "t": "2026-12-08",
           "raw": 16.66
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 14.24
         }
       ]
     },
@@ -1694,7 +1749,9 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
-      "ts": 1796747037282,
+      "ts": 1796842272387,
+      "cm": 7.75,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-5",
       "history": [
         {
           "t": "2026-11-04",
@@ -1835,6 +1892,10 @@
         {
           "t": "2026-12-08",
           "raw": 5.4
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 5.4
         }
       ]
     },
@@ -1845,7 +1906,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/pidgeot-8",
-      "ts": 1796747040481,
+      "ts": 1796842276023,
       "history": [
         {
           "t": "2026-11-04",
@@ -1986,18 +2047,23 @@
         {
           "t": "2026-12-08",
           "raw": 22.71
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 22.71
         }
       ]
     },
     "29": {
-      "raw": 14.5,
-      "psa9": 37.72,
-      "psa10": 45.99,
+      "raw": 15.18,
+      "psa9": 38.64,
+      "psa10": 46,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/venomoth-13",
-      "ts": 1796747043685,
+      "ts": 1796842279966,
       "cm": 23.02,
+      "tcg": 87.36,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-13",
       "history": [
         {
@@ -2139,19 +2205,21 @@
         {
           "t": "2026-12-08",
           "raw": 14.5
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 15.18
         }
       ]
     },
     "30": {
-      "raw": 11.57,
+      "raw": 14.39,
       "psa9": 67.62,
-      "psa10": 76.43,
+      "psa10": 99.73,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12",
-      "ts": 1796747047693,
-      "cm": 18.25,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-12",
+      "ts": 1796842283659,
       "history": [
         {
           "t": "2026-11-04",
@@ -2292,6 +2360,10 @@
         {
           "t": "2026-12-08",
           "raw": 11.57
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 14.39
         }
       ]
     },
@@ -2302,7 +2374,9 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/flareon-3",
-      "ts": 1796747051653,
+      "ts": 1796842287849,
+      "cm": 100.38,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-3",
       "history": [
         {
           "t": "2026-11-04",
@@ -2443,6 +2517,10 @@
         {
           "t": "2026-12-08",
           "raw": 37.8
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 37.8
         }
       ]
     },
@@ -2453,7 +2531,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/jolteon-4",
-      "ts": 1796747055616,
+      "ts": 1796842292148,
       "history": [
         {
           "t": "2026-11-04",
@@ -2594,17 +2672,21 @@
         {
           "t": "2026-12-08",
           "raw": 31.48
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 31.48
         }
       ]
     },
     "33": {
-      "raw": 15.18,
+      "raw": 14.98,
       "psa9": 42.32,
-      "psa10": 64.4,
+      "psa10": 66.6,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/hypno-8",
-      "ts": 1796747058821,
+      "ts": 1796842295260,
       "history": [
         {
           "t": "2026-11-04",
@@ -2745,17 +2827,21 @@
         {
           "t": "2026-12-08",
           "raw": 15.18
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 14.98
         }
       ]
     },
     "34": {
-      "raw": 21.14,
-      "psa9": 56.58,
-      "psa10": 84.18,
+      "raw": 22.28,
+      "psa9": 59.8,
+      "psa10": 79.28,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/haunter-6",
-      "ts": 1796747062488,
+      "ts": 1796842299137,
       "history": [
         {
           "t": "2026-11-04",
@@ -2896,17 +2982,21 @@
         {
           "t": "2026-12-08",
           "raw": 21.14
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 22.28
         }
       ]
     },
     "35": {
-      "raw": 24.84,
+      "raw": 30.36,
       "psa9": 60.3,
-      "psa10": 102.38,
+      "psa10": 107.03,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/moltres-12",
-      "ts": 1796747065478,
+      "ts": 1796842302955,
       "history": [
         {
           "t": "2026-11-04",
@@ -3047,6 +3137,10 @@
         {
           "t": "2026-12-08",
           "raw": 24.84
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 30.36
         }
       ]
     },
@@ -3057,7 +3151,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/zapdos-15",
-      "ts": 1796747068476,
+      "ts": 1796842306478,
       "cm": 28.61,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-15",
       "history": [
@@ -3200,6 +3294,10 @@
         {
           "t": "2026-12-08",
           "raw": 14.26
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 14.26
         }
       ]
     },
@@ -3210,9 +3308,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/articuno-2",
-      "ts": 1796747071825,
-      "cm": 67.05,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-2",
+      "ts": 1796842309918,
       "history": [
         {
           "t": "2026-11-04",
@@ -3353,6 +3449,10 @@
         {
           "t": "2026-12-08",
           "raw": 28.62
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 28.62
         }
       ]
     },
@@ -3363,7 +3463,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-arbok-2",
-      "ts": 1796747075420,
+      "ts": 1796842313539,
       "cm": 12.61,
       "tcg": 61.43,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/base5-2",
@@ -3507,17 +3607,21 @@
         {
           "t": "2026-12-08",
           "raw": 11.27
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 11.27
         }
       ]
     },
     "39": {
-      "raw": 20.63,
+      "raw": 19.28,
       "psa9": 41.16,
-      "psa10": 61.68,
+      "psa10": 61.66,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-golbat-7",
-      "ts": 1796747078772,
+      "ts": 1796842316984,
       "history": [
         {
           "t": "2026-11-04",
@@ -3658,20 +3762,21 @@
         {
           "t": "2026-12-08",
           "raw": 20.63
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 19.28
         }
       ]
     },
     "40": {
       "raw": 27.38,
-      "psa9": 45.35,
-      "psa10": 75.36,
+      "psa9": 45.47,
+      "psa10": 68.99,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-vileplume-13",
-      "ts": 1796747081976,
-      "cm": 42.71,
-      "tcg": 65.41,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base5-13",
+      "ts": 1796842320559,
       "history": [
         {
           "t": "2026-11-04",
@@ -3812,6 +3917,10 @@
         {
           "t": "2026-12-08",
           "raw": 27.38
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 27.38
         }
       ]
     },
@@ -3822,7 +3931,10 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-blastoise-3",
-      "ts": 1796747085394,
+      "ts": 1796842324070,
+      "cm": 255.08,
+      "tcg": 476.56,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base5-3",
       "history": [
         {
           "t": "2026-11-04",
@@ -3962,6 +4074,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 98.9
+        },
+        {
+          "t": "2026-12-09",
           "raw": 98.9
         }
       ]
@@ -3973,7 +4089,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/emma-107",
-      "ts": 1796746529847,
+      "ts": 1796841751479,
       "history": [
         {
           "t": "2026-11-04",
@@ -4114,6 +4230,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.1
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.1
         }
       ]
     },
@@ -4124,7 +4244,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/krookodile-ex-55",
-      "ts": 1796746532891,
+      "ts": 1796841755495,
       "history": [
         {
           "t": "2026-11-04",
@@ -4265,6 +4385,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.48
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.48
         }
       ]
     },
@@ -4275,7 +4399,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/tauros-96",
-      "ts": 1796746536043,
+      "ts": 1796841758873,
       "history": [
         {
           "t": "2026-11-04",
@@ -4415,6 +4539,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 2.51
+        },
+        {
+          "t": "2026-12-09",
           "raw": 2.51
         }
       ]
@@ -4426,7 +4554,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/goodra-68",
-      "ts": 1796746543297,
+      "ts": 1796841765658,
       "history": [
         {
           "t": "2026-11-04",
@@ -4567,6 +4695,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.44
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.44
         }
       ]
     },
@@ -4577,7 +4709,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/sliggoo-95",
-      "ts": 1796746546395,
+      "ts": 1796841768940,
       "history": [
         {
           "t": "2026-11-04",
@@ -4718,6 +4850,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.35
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.35
         }
       ]
     },
@@ -4728,7 +4864,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/xerneas-42",
-      "ts": 1796746549638,
+      "ts": 1796841771940,
       "history": [
         {
           "t": "2026-11-04",
@@ -4869,6 +5005,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.65
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.65
         }
       ]
     },
@@ -4879,7 +5019,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/ampharos-29",
-      "ts": 1796746552509,
+      "ts": 1796841774946,
       "history": [
         {
           "t": "2026-11-04",
@@ -5020,6 +5160,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.66
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.66
         }
       ]
     },
@@ -5030,7 +5174,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/deoxys-32",
-      "ts": 1796746555365,
+      "ts": 1796841778166,
       "history": [
         {
           "t": "2026-11-04",
@@ -5171,6 +5315,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.82
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.82
         }
       ]
     },
@@ -5181,7 +5329,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-mega-evolution/mega-venusaur-ex-155",
-      "ts": 1796746558681,
+      "ts": 1796841781524,
       "history": [
         {
           "t": "2026-11-04",
@@ -5322,17 +5470,21 @@
         {
           "t": "2026-12-08",
           "raw": 9.03
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 9.03
         }
       ]
     },
     "c10": {
-      "raw": 1.32,
+      "raw": 1.55,
       "psa9": 3.03,
       "psa10": 11.04,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-clefable-ex-31",
-      "ts": 1796746564664,
+      "ts": 1796841788577,
       "history": [
         {
           "t": "2026-11-04",
@@ -5473,17 +5625,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.32
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.55
         }
       ]
     },
     "c11": {
-      "raw": 1.83,
+      "raw": 2,
       "psa9": 9.66,
       "psa10": 11.96,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/meowth-ex-62",
-      "ts": 1796746567552,
+      "ts": 1796841791688,
       "history": [
         {
           "t": "2026-11-04",
@@ -5624,17 +5780,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.83
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2
         }
       ]
     },
     "c13": {
-      "raw": 0.64,
+      "raw": 0.91,
       "psa9": null,
       "psa10": null,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/poke-pad-81",
-      "ts": 1796746570578,
+      "ts": 1796841794942,
       "history": [
         {
           "t": "2026-11-04",
@@ -5775,6 +5935,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.64
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.91
         }
       ]
     },
@@ -5785,7 +5949,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/lumiose-city-111",
-      "ts": 1796746573628,
+      "ts": 1796841798046,
       "history": [
         {
           "t": "2026-11-04",
@@ -5926,6 +6090,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.49
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.49
         }
       ]
     },
@@ -5936,7 +6104,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/espurr-95",
-      "ts": 1796746576481,
+      "ts": 1796841801234,
       "history": [
         {
           "t": "2026-11-04",
@@ -6077,6 +6245,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.76
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.76
         }
       ]
     },
@@ -6087,7 +6259,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-ascended-heroes/hop%27s-trevenant-96",
-      "ts": 1796746579720,
+      "ts": 1796841804884,
       "history": [
         {
           "t": "2026-11-04",
@@ -6228,6 +6400,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.23
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.23
         }
       ]
     },
@@ -6238,7 +6414,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-ascended-heroes/raboot-37",
-      "ts": 1796746582822,
+      "ts": 1796841808091,
       "history": [
         {
           "t": "2026-11-04",
@@ -6378,6 +6554,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 0.12
+        },
+        {
+          "t": "2026-12-09",
           "raw": 0.12
         }
       ]
@@ -6389,7 +6569,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/zacian-holo-45",
-      "ts": 1796746586429,
+      "ts": 1796841811605,
       "history": [
         {
           "t": "2026-11-04",
@@ -6530,6 +6710,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.37
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.37
         }
       ]
     },
@@ -6540,7 +6724,9 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-temporal-forces/pikachu-2026-pokemon-day-51",
-      "ts": 1796746589252,
+      "ts": 1796841815094,
+      "cm": 0.33,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv5-51",
       "history": [
         {
           "t": "2026-11-04",
@@ -6681,6 +6867,10 @@
         {
           "t": "2026-12-08",
           "raw": 3.29
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.29
         }
       ]
     },
@@ -6691,7 +6881,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-black-bolt/serperior-ex-159",
-      "ts": 1796746633422,
+      "ts": 1796841860572,
       "history": [
         {
           "t": "2026-11-04",
@@ -6832,6 +7022,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.05
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.05
         }
       ]
     },
@@ -6842,7 +7036,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-black-bolt/genesect-ex-69",
-      "ts": 1796746636673,
+      "ts": 1796841864063,
       "history": [
         {
           "t": "2026-11-04",
@@ -6982,6 +7176,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.44
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.44
         }
       ]
@@ -6993,7 +7191,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-black-bolt/fraxure-151",
-      "ts": 1796746639916,
+      "ts": 1796841866955,
       "history": [
         {
           "t": "2026-11-04",
@@ -7133,6 +7331,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 6.88
+        },
+        {
+          "t": "2026-12-09",
           "raw": 6.88
         }
       ]
@@ -7144,7 +7346,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-ancient-roar/crustle-67",
-      "ts": 1796746642921,
+      "ts": 1796841869919,
       "history": [
         {
           "t": "2026-11-04",
@@ -7284,18 +7486,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 2.76
+        },
+        {
+          "t": "2026-12-09",
           "raw": 2.76
         }
       ]
     },
     "c37": {
-      "raw": 2.89,
+      "raw": 3.21,
       "psa9": 3.68,
       "psa10": 5.07,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-ancient-roar/wimpod-69",
-      "ts": 1796746646280,
+      "ts": 1796841873380,
       "history": [
         {
           "t": "2026-11-04",
@@ -7436,17 +7642,21 @@
         {
           "t": "2026-12-08",
           "raw": 2.89
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.21
         }
       ]
     },
     "c38": {
       "raw": 5.11,
       "psa9": 5.87,
-      "psa10": 12.19,
+      "psa10": 11.73,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-ancient-roar/brute-bonnet-77",
-      "ts": 1796746649814,
+      "ts": 1796841876589,
       "history": [
         {
           "t": "2026-11-04",
@@ -7586,6 +7796,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 5.11
+        },
+        {
+          "t": "2026-12-09",
           "raw": 5.11
         }
       ]
@@ -7597,7 +7811,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-ancient-roar/lokix-52",
-      "ts": 1796746653031,
+      "ts": 1796841879705,
       "history": [
         {
           "t": "2026-11-04",
@@ -7737,6 +7951,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.19
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.19
         }
       ]
@@ -7748,7 +7966,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-clay-burst/flamigo-65",
-      "ts": 1796746656102,
+      "ts": 1796841882874,
       "history": [
         {
           "t": "2026-11-04",
@@ -7889,12 +8107,16 @@
         {
           "t": "2026-12-08",
           "raw": 1.55
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.55
         }
       ]
     },
     "c41": {
       "currency": "EUR",
-      "ts": 1796746658948,
+      "ts": 1796841887148,
       "cm": 88.28,
       "tcg": 339.71,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-11",
@@ -7908,17 +8130,21 @@
         {
           "t": "2026-12-08",
           "raw": 88.28
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 88.28
         }
       ]
     },
     "c42": {
-      "raw": 0.92,
+      "raw": 1.67,
       "psa9": null,
       "psa10": 9.2,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-ascended-heroes/mega-hawlucha-ex-116",
-      "ts": 1796746661729,
+      "ts": 1796841890108,
       "history": [
         {
           "t": "2026-11-04",
@@ -8059,17 +8285,21 @@
         {
           "t": "2026-12-08",
           "raw": 0.92
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.67
         }
       ]
     },
     "c43": {
-      "raw": 1.83,
+      "raw": 2,
       "psa9": 9.66,
       "psa10": 11.96,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/meowth-ex-62",
-      "ts": 1796746664858,
+      "ts": 1796841893312,
       "history": [
         {
           "t": "2026-11-04",
@@ -8210,6 +8440,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.83
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2
         }
       ]
     },
@@ -8220,7 +8454,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/decidueye-ex-12",
-      "ts": 1796746668502,
+      "ts": 1796841896981,
       "history": [
         {
           "t": "2026-11-04",
@@ -8360,18 +8594,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.38
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.38
         }
       ]
     },
     "c46": {
-      "raw": 1.27,
-      "psa9": 8.74,
+      "raw": 1.22,
+      "psa9": 7.36,
       "psa10": 9.2,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/salazzle-ex-16",
-      "ts": 1796746671655,
+      "ts": 1796841900251,
       "history": [
         {
           "t": "2026-11-04",
@@ -8512,17 +8750,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.27
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.22
         }
       ]
     },
     "c47": {
-      "raw": 1.19,
+      "raw": 1.22,
       "psa9": 7.36,
       "psa10": 9.43,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/aurorus-24",
-      "ts": 1796746674769,
+      "ts": 1796841903403,
       "history": [
         {
           "t": "2026-11-04",
@@ -8663,17 +8905,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.19
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.22
         }
       ]
     },
     "c48": {
-      "raw": 2.67,
+      "raw": 2.27,
       "psa9": null,
       "psa10": null,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/sacred-ash-115",
-      "ts": 1796746678126,
+      "ts": 1796841906763,
       "history": [
         {
           "t": "2026-11-04",
@@ -8814,17 +9060,21 @@
         {
           "t": "2026-12-08",
           "raw": 2.67
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.27
         }
       ]
     },
     "c49": {
-      "raw": 2.3,
+      "raw": 2.18,
       "psa9": null,
       "psa10": 9.2,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/spewpa-89",
-      "ts": 1796746681299,
+      "ts": 1796841910000,
       "history": [
         {
           "t": "2026-11-04",
@@ -8965,6 +9215,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.3
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.18
         }
       ]
     },
@@ -8975,7 +9229,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/probopass-96",
-      "ts": 1796746684289,
+      "ts": 1796841914149,
       "history": [
         {
           "t": "2026-11-04",
@@ -9116,17 +9370,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.83
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.83
         }
       ]
     },
     "c50": {
-      "raw": 2.76,
-      "psa9": 9.2,
-      "psa10": 9.33,
+      "raw": 3.03,
+      "psa9": 7.36,
+      "psa10": 8.83,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-ascended-heroes/hop%27s-trevenant-237",
-      "ts": 1796746687275,
+      "ts": 1796841917190,
       "history": [
         {
           "t": "2026-11-04",
@@ -9267,6 +9525,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.76
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.03
         }
       ]
     },
@@ -9277,7 +9539,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/leafeon-5",
-      "ts": 1796746690164,
+      "ts": 1796841920440,
       "tcg": 0.29,
       "history": [
         {
@@ -9419,17 +9681,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.37
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.37
         }
       ]
     },
     "c52": {
-      "raw": 1.9,
+      "raw": 1.78,
       "psa9": 12.77,
       "psa10": 22.5,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/miltank-master-ball-81",
-      "ts": 1796746693319,
+      "ts": 1796841924480,
       "history": [
         {
           "t": "2026-11-04",
@@ -9570,6 +9836,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.9
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.78
         }
       ]
     },
@@ -9580,7 +9850,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/goldeen-master-ball-20",
-      "ts": 1796746696181,
+      "ts": 1796841927667,
       "history": [
         {
           "t": "2026-11-04",
@@ -9721,6 +9991,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.69
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.69
         }
       ]
     },
@@ -9731,7 +10005,8 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/prime-catcher-119",
-      "ts": 1796746699757,
+      "ts": 1796841930845,
+      "tcg": 0.43,
       "history": [
         {
           "t": "2026-11-04",
@@ -9872,6 +10147,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.46
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.46
         }
       ]
     },
@@ -9882,7 +10161,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-vivid-voltage/raikou-50",
-      "ts": 1796746709631,
+      "ts": 1796841941206,
       "history": [
         {
           "t": "2026-11-04",
@@ -10023,6 +10302,10 @@
         {
           "t": "2026-12-08",
           "raw": 6.44
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 6.44
         }
       ]
     },
@@ -10033,7 +10316,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/yveltal-ex-105",
-      "ts": 1796746712707,
+      "ts": 1796841944879,
       "history": [
         {
           "t": "2026-11-04",
@@ -10173,6 +10456,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 4.15
+        },
+        {
+          "t": "2026-12-09",
           "raw": 4.15
         }
       ]
@@ -10184,7 +10471,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/jacinthe-110",
-      "ts": 1796746715601,
+      "ts": 1796841948042,
       "history": [
         {
           "t": "2026-11-04",
@@ -10325,6 +10612,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.57
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.57
         }
       ]
     },
@@ -10335,7 +10626,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-floette-ex-35",
-      "ts": 1796746718873,
+      "ts": 1796841951313,
       "history": [
         {
           "t": "2026-11-04",
@@ -10476,6 +10767,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.53
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.53
         }
       ]
     },
@@ -10486,7 +10781,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-greninja-ex-22",
-      "ts": 1796746722142,
+      "ts": 1796841955324,
       "history": [
         {
           "t": "2026-11-04",
@@ -10626,18 +10921,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.83
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.83
         }
       ]
     },
     "c67": {
-      "raw": 2.93,
+      "raw": 3.28,
       "psa9": null,
       "psa10": 9.9,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/wondrous-patch-117",
-      "ts": 1796746725285,
+      "ts": 1796841959681,
       "history": [
         {
           "t": "2026-11-04",
@@ -10778,6 +11077,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.93
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.28
         }
       ]
     },
@@ -10788,7 +11091,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/xerneas-91",
-      "ts": 1796746728154,
+      "ts": 1796841963398,
       "history": [
         {
           "t": "2026-11-04",
@@ -10928,6 +11231,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 4.6
+        },
+        {
+          "t": "2026-12-09",
           "raw": 4.6
         }
       ]
@@ -10939,7 +11246,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/garbodor-57",
-      "ts": 1796746731418,
+      "ts": 1796841966633,
       "history": [
         {
           "t": "2026-11-04",
@@ -11079,18 +11386,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 0.15
+        },
+        {
+          "t": "2026-12-09",
           "raw": 0.15
         }
       ]
     },
     "c71": {
-      "raw": 1.16,
+      "raw": 1.01,
       "psa9": 9.19,
       "psa10": 11.04,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-paldea-evolved/paldean-clodsire-ex-130",
-      "ts": 1796746734675,
+      "ts": 1796841970065,
       "history": [
         {
           "t": "2026-11-04",
@@ -11231,17 +11542,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.16
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.01
         }
       ]
     },
     "c72": {
-      "raw": 0.91,
+      "raw": 0.68,
       "psa9": null,
       "psa10": 12.89,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-obsidian-flames/toedscruel-ex-22",
-      "ts": 1796746737636,
+      "ts": 1796841973452,
       "history": [
         {
           "t": "2026-11-04",
@@ -11382,6 +11697,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.91
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.68
         }
       ]
     },
@@ -11392,7 +11711,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-obsidian-flames/capsakid-reverse-holo-23",
-      "ts": 1796746740881,
+      "ts": 1796841976796,
       "history": [
         {
           "t": "2026-11-04",
@@ -11532,6 +11851,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 0.18
+        },
+        {
+          "t": "2026-12-09",
           "raw": 0.18
         }
       ]
@@ -11543,7 +11866,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-obsidian-flames/eiscue-ex-210",
-      "ts": 1796746744039,
+      "ts": 1796841979899,
       "cm": 1.22,
       "tcg": 1.44,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-210",
@@ -11687,17 +12010,23 @@
         {
           "t": "2026-12-08",
           "raw": 2.13
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.13
         }
       ]
     },
     "c77": {
-      "raw": 0.98,
+      "raw": 1.17,
       "psa9": 6.44,
       "psa10": 7.59,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/arven%27s-mabosstiff-ex-139",
-      "ts": 1796746747710,
+      "ts": 1796841983573,
+      "tcg": 0.12,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv9-139",
       "history": [
         {
           "t": "2026-11-04",
@@ -11838,6 +12167,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.98
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.17
         }
       ]
     },
@@ -11848,7 +12181,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/tauros-96",
-      "ts": 1796746750906,
+      "ts": 1796841986984,
       "history": [
         {
           "t": "2026-11-04",
@@ -11988,6 +12321,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 2.51
+        },
+        {
+          "t": "2026-12-09",
           "raw": 2.51
         }
       ]
@@ -11999,7 +12336,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/beedrill-ex-3",
-      "ts": 1796746753865,
+      "ts": 1796841990707,
       "history": [
         {
           "t": "2026-11-04",
@@ -12139,6 +12476,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.44
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.44
         }
       ]
@@ -12150,7 +12491,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-pyroar-ex-15",
-      "ts": 1796746757350,
+      "ts": 1796841994002,
       "history": [
         {
           "t": "2026-11-04",
@@ -12290,6 +12631,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 1.66
+        },
+        {
+          "t": "2026-12-09",
           "raw": 1.66
         }
       ]
@@ -12301,7 +12646,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/xerneas-91",
-      "ts": 1796746760304,
+      "ts": 1796841997606,
       "history": [
         {
           "t": "2026-11-04",
@@ -12441,6 +12786,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 4.6
+        },
+        {
+          "t": "2026-12-09",
           "raw": 4.6
         }
       ]
@@ -12452,7 +12801,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/caterpie-172",
-      "ts": 1796746765666,
+      "ts": 1796842003808,
       "history": [
         {
           "t": "2026-11-04",
@@ -12592,6 +12941,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 5.5
+        },
+        {
+          "t": "2026-12-09",
           "raw": 5.5
         }
       ]
@@ -12603,7 +12956,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/arbok-ex-187",
-      "ts": 1796746768568,
+      "ts": 1796842007382,
       "history": [
         {
           "t": "2026-11-04",
@@ -12743,18 +13096,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 3.17
+        },
+        {
+          "t": "2026-12-09",
           "raw": 3.17
         }
       ]
     },
     "c100": {
-      "raw": 2.28,
+      "raw": 2.37,
       "psa9": null,
       "psa10": 12.88,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/prism-tower-111",
-      "ts": 1796746794517,
+      "ts": 1796842038454,
       "history": [
         {
           "t": "2026-11-04",
@@ -12895,17 +13252,21 @@
         {
           "t": "2026-12-08",
           "raw": 2.28
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.37
         }
       ]
     },
     "c101": {
-      "raw": 0.21,
+      "raw": 0.2,
       "psa9": null,
       "psa10": null,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-obsidian-flames/oinkologne-183",
-      "ts": 1796746797369,
+      "ts": 1796842041923,
       "cm": 0.08,
       "tcg": 0.15,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-183",
@@ -13049,6 +13410,10 @@
         {
           "t": "2026-12-08",
           "raw": 0.21
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.2
         }
       ]
     },
@@ -13059,7 +13424,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/cinccino-ex-73",
-      "ts": 1796746800635,
+      "ts": 1796842045328,
       "history": [
         {
           "t": "2026-11-04",
@@ -13200,17 +13565,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.51
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.51
         }
       ]
     },
     "c103": {
-      "raw": 2.75,
+      "raw": 2.76,
       "psa9": 8.69,
-      "psa10": 12.94,
+      "psa10": 15.29,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-obsidian-flames/absol-ex-214",
-      "ts": 1796746803891,
+      "ts": 1796842052332,
       "history": [
         {
           "t": "2026-11-04",
@@ -13351,6 +13720,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.75
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.76
         }
       ]
     },
@@ -13361,7 +13734,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/crobat-93",
-      "ts": 1796746806914,
+      "ts": 1796842055538,
       "history": [
         {
           "t": "2026-11-04",
@@ -13501,6 +13874,10 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 2.57
+        },
+        {
+          "t": "2026-12-09",
           "raw": 2.57
         }
       ]
@@ -13512,7 +13889,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/roxie%27s-performance-reverse-holo-81",
-      "ts": 1796746810395,
+      "ts": 1796842058850,
       "history": [
         {
           "t": "2026-11-04",
@@ -13561,6 +13938,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.24
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.24
         }
       ]
     },
@@ -13571,7 +13952,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-pyroar-ex-15",
-      "ts": 1796746813353,
+      "ts": 1796842062023,
       "history": [
         {
           "t": "2026-11-04",
@@ -13712,6 +14093,10 @@
         {
           "t": "2026-12-08",
           "raw": 1.66
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.66
         }
       ]
     },
@@ -13722,7 +14107,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/aurorus-92",
-      "ts": 1796746817173,
+      "ts": 1796842065388,
       "history": [
         {
           "t": "2026-11-04",
@@ -13863,17 +14248,21 @@
         {
           "t": "2026-12-08",
           "raw": 2.54
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.54
         }
       ]
     },
     "c109": {
-      "raw": 5.24,
+      "raw": 4.62,
       "psa9": 5.75,
       "psa10": 13.36,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/iron-treads-ex-248",
-      "ts": 1796746825461,
+      "ts": 1796842073556,
       "cm": 4.57,
       "tcg": 3.73,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv1-248",
@@ -14017,17 +14406,21 @@
         {
           "t": "2026-12-08",
           "raw": 5.24
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 4.62
         }
       ]
     },
     "c110": {
-      "raw": 0.81,
+      "raw": 0.82,
       "psa9": 15.64,
-      "psa10": 19.1,
+      "psa10": 19.11,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-platinum/riolu-91",
-      "ts": 1796746830915,
+      "ts": 1796842077696,
       "history": [
         {
           "t": "2026-11-04",
@@ -14168,17 +14561,21 @@
         {
           "t": "2026-12-08",
           "raw": 0.81
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 0.82
         }
       ]
     },
     "c111": {
-      "raw": 3.31,
+      "raw": 3.11,
       "psa9": 7.35,
       "psa10": 10.12,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-mega-evolution/shedinja-144",
-      "ts": 1796746834269,
+      "ts": 1796842080683,
       "tcg": 2.89,
       "history": [
         {
@@ -14320,6 +14717,10 @@
         {
           "t": "2026-12-08",
           "raw": 3.31
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.11
         }
       ]
     },
@@ -14330,7 +14731,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/mega-gallade-ex-48",
-      "ts": 1796746866898,
+      "ts": 1796842102909,
       "history": [
         {
           "t": "2026-11-04",
@@ -14471,17 +14872,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.38
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.38
         }
       ]
     },
     "c119": {
-      "raw": 2.76,
+      "raw": 2.82,
       "psa9": 4.79,
-      "psa10": 12.29,
+      "psa10": 12.33,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/electrike-196",
-      "ts": 1796746876542,
+      "ts": 1796842106435,
       "history": [
         {
           "t": "2026-11-04",
@@ -14622,17 +15027,22 @@
         {
           "t": "2026-12-08",
           "raw": 2.76
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.82
         }
       ]
     },
     "c120": {
-      "raw": 1.82,
+      "raw": 1.65,
       "psa9": null,
       "psa10": 13.8,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/steven%27s-metagross-ex-145",
-      "ts": 1796746879438,
+      "ts": 1796842109859,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv9-145",
       "history": [
         {
           "t": "2026-11-04",
@@ -14773,6 +15183,25 @@
         {
           "t": "2026-12-08",
           "raw": 1.82
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.65
+        }
+      ]
+    },
+    "c121": {
+      "currency": "EUR",
+      "ts": 1796842115193,
+      "cm": 2.12,
+      "tcg": 0.9,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-138",
+      "raw": 2.12,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-09",
+          "raw": 2.12
         }
       ]
     },
@@ -14783,7 +15212,10 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chilling-reign/galarian-moltres-v-97",
-      "ts": 1796746908138,
+      "ts": 1796842143857,
+      "cm": 1.59,
+      "tcg": 1.59,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh6-97",
       "history": [
         {
           "t": "2026-11-04",
@@ -14924,12 +15356,16 @@
         {
           "t": "2026-12-08",
           "raw": 1.83
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 1.83
         }
       ]
     },
     "c132": {
       "currency": "EUR",
-      "ts": 1796746924280,
+      "ts": 1796842158343,
       "cm": 25.43,
       "tcg": 19.44,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-211",
@@ -14939,21 +15375,10 @@
         {
           "t": "2026-12-08",
           "raw": 25.43
-        }
-      ]
-    },
-    "c133": {
-      "currency": "EUR",
-      "ts": 1796746926912,
-      "cm": 20.91,
-      "tcg": 12.17,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-212",
-      "raw": 20.91,
-      "source": "cardmarket",
-      "history": [
+        },
         {
-          "t": "2026-12-08",
-          "raw": 20.91
+          "t": "2026-12-09",
+          "raw": 25.43
         }
       ]
     },
@@ -14964,7 +15389,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-perfect-order/clefairy-94",
-      "ts": 1796746929823,
+      "ts": 1796842163863,
       "history": [
         {
           "t": "2026-11-19",
@@ -15045,33 +15470,21 @@
         {
           "t": "2026-12-08",
           "raw": 11.01
-        }
-      ]
-    },
-    "c135": {
-      "currency": "EUR",
-      "ts": 1796746932554,
-      "cm": 1.96,
-      "tcg": 5.69,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv4pt5-150",
-      "raw": 1.96,
-      "source": "cardmarket",
-      "history": [
+        },
         {
-          "t": "2026-12-08",
-          "raw": 1.96
+          "t": "2026-12-09",
+          "raw": 11.01
         }
       ]
     },
     "c136": {
-      "raw": 2.72,
+      "raw": 2.73,
       "psa9": 8.06,
-      "psa10": 13.55,
+      "psa10": 13.54,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-mega-evolution/delibird-152",
-      "ts": 1796746935570,
-      "tcg": 2.07,
+      "ts": 1796842170144,
       "history": [
         {
           "t": "2026-11-04",
@@ -15212,6 +15625,10 @@
         {
           "t": "2026-12-08",
           "raw": 2.72
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 2.73
         }
       ]
     },
@@ -15222,8 +15639,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chinese-151-collect/mew-ex-191",
-      "ts": 1796746938733,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3pt5-191",
+      "ts": 1796842173398,
       "history": [
         {
           "t": "2026-12-05",
@@ -15240,17 +15656,36 @@
         {
           "t": "2026-12-08",
           "raw": 122.19
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 122.19
+        }
+      ]
+    },
+    "c151": {
+      "currency": "EUR",
+      "ts": 1796842176169,
+      "cm": 0.91,
+      "tcg": 0.75,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-124",
+      "raw": 0.91,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-09",
+          "raw": 0.91
         }
       ]
     },
     "c157": {
-      "raw": 1.77,
+      "raw": 1.48,
       "psa9": null,
       "psa10": 11.04,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/cynthia%27s-garchomp-ex-104",
-      "ts": 1796746949443,
+      "ts": 1796842184302,
       "cm": 0.9,
       "tcg": 0.85,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv10-104",
@@ -15394,36 +15829,21 @@
         {
           "t": "2026-12-08",
           "raw": 1.77
-        }
-      ]
-    },
-    "c159": {
-      "currency": "EUR",
-      "ts": 1796746955886,
-      "cm": 0.51,
-      "tcg": 0.51,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv9-111",
-      "raw": 0.51,
-      "source": "cardmarket",
-      "history": [
-        {
-          "t": "2026-12-07",
-          "raw": 0.51
         },
         {
-          "t": "2026-12-08",
-          "raw": 0.51
+          "t": "2026-12-09",
+          "raw": 1.48
         }
       ]
     },
     "c181": {
-      "raw": 3.89,
+      "raw": 3.06,
       "psa9": 32.19,
-      "psa10": 38.58,
+      "psa10": 37.26,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/pikachu-58",
-      "ts": 1796746959336,
+      "ts": 1796842194645,
       "history": [
         {
           "t": "2026-11-04",
@@ -15564,17 +15984,21 @@
         {
           "t": "2026-12-08",
           "raw": 3.89
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.06
         }
       ]
     },
     "o1": {
-      "raw": 104.19,
+      "raw": 112.24,
       "psa9": 109.55,
       "psa10": 132.02,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-champion%27s-path/charizard-vmax-74",
-      "ts": 1796746960314,
+      "ts": 1796842195680,
       "history": [
         {
           "t": "2026-11-30",
@@ -15611,6 +16035,10 @@
         {
           "t": "2026-12-08",
           "raw": 104.19
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 112.24
         }
       ]
     },
@@ -15621,7 +16049,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-chaos-rising/xerneas-91",
-      "ts": 1796746972115,
+      "ts": 1796842209631,
       "history": [
         {
           "t": "2026-11-04",
@@ -15761,18 +16189,22 @@
         },
         {
           "t": "2026-12-08",
+          "raw": 4.6
+        },
+        {
+          "t": "2026-12-09",
           "raw": 4.6
         }
       ]
     },
     "o21": {
-      "raw": 4.71,
-      "psa9": 17,
-      "psa10": 24.21,
+      "raw": 3.73,
+      "psa9": 17.01,
+      "psa10": 24.07,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/sneasel-25",
-      "ts": 1796746977700,
+      "ts": 1796842213114,
       "history": [
         {
           "t": "2026-11-04",
@@ -15913,17 +16345,21 @@
         {
           "t": "2026-12-08",
           "raw": 4.71
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 3.73
         }
       ]
     },
     "o22": {
-      "raw": 7.8,
+      "raw": 7.83,
       "psa9": 14.94,
-      "psa10": 48.91,
+      "psa10": 48.6,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/togepi-51",
-      "ts": 1796746978152,
+      "ts": 1796842213971,
       "history": [
         {
           "t": "2026-11-04",
@@ -16028,20 +16464,21 @@
         {
           "t": "2026-12-08",
           "raw": 7.8
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 7.83
         }
       ]
     },
     "o24": {
-      "raw": 18.4,
+      "raw": 17.71,
       "psa9": 46,
-      "psa10": 68.6,
+      "psa10": 63.41,
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-fossil/aerodactyl-1",
-      "ts": 1796746982551,
-      "cm": 44.11,
-      "tcg": 87.3,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-1",
+      "ts": 1796842218650,
       "history": [
         {
           "t": "2026-11-04",
@@ -16182,6 +16619,10 @@
         {
           "t": "2026-12-08",
           "raw": 18.4
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 17.71
         }
       ]
     },
@@ -16192,7 +16633,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/snorlax-11",
-      "ts": 1796746986418,
+      "ts": 1796842223433,
       "history": [
         {
           "t": "2026-11-04",
@@ -16333,6 +16774,10 @@
         {
           "t": "2026-12-08",
           "raw": 60.44
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 60.44
         }
       ]
     },
@@ -16343,7 +16788,10 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-jungle/jigglypuff-1st-edition-54",
-      "ts": 1796746993083,
+      "ts": 1796842229735,
+      "cm": 1.4,
+      "tcg": 6.86,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-54",
       "history": [
         {
           "t": "2026-11-04",
@@ -16484,6 +16932,10 @@
         {
           "t": "2026-12-08",
           "raw": 5.95
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 5.95
         }
       ]
     },
@@ -16494,7 +16946,7 @@
       "currency": "EUR",
       "source": "pricecharting",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
-      "ts": 1796746998765,
+      "ts": 1796842235918,
       "tcg": 878.28,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-4",
       "history": [
@@ -16637,6 +17089,24 @@
         {
           "t": "2026-12-08",
           "raw": 302.13
+        },
+        {
+          "t": "2026-12-09",
+          "raw": 302.13
+        }
+      ]
+    },
+    "o27": {
+      "currency": "EUR",
+      "ts": 1796842239151,
+      "cm": 112.85,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-8",
+      "raw": 112.85,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-09",
+          "raw": 112.85
         }
       ]
     }
