@@ -83,9 +83,15 @@ async function tcgdexApi(lang, id) {
   } catch { return null; }
 }
 
+// Variantes de rareté LimitlessTCG (sets JP absents de tcgdex).
+const LTCG_VARIANTS = ["P", "R", "RR", "AR", "SAR", "SR", "SIR", "IR", "UR", "HR", "MA"];
+
 // Construit la liste ordonnée d'URLs candidates pour une carte.
 function candidates(card) {
-  const [setCode, numRaw] = card.tcgdex.split("-");
+  // Découpe sur le DERNIER tiret : gère les ids multi-tirets (ex. "30th-c-11" → set "30th-c", n° "11").
+  const li = card.tcgdex.lastIndexOf("-");
+  const setCode = li === -1 ? card.tcgdex : card.tcgdex.slice(0, li);
+  const numRaw = li === -1 ? "" : card.tcgdex.slice(li + 1);
   const num = numRaw;
   const pad = numRaw.padStart(3, "0");
   const lang = LANG_API[card.lang] || "en";
@@ -96,6 +102,13 @@ function candidates(card) {
   if (series) for (const n of [pad, num]) list.push({ url: `https://assets.tcgdex.net/${lang}/${series}/${setCode}/${n}/high.webp`, lang, source: "tcgdex-cdn", api: false });
   // 2. API TCGdex natif (chemin exact)
   list.push({ apiLang: lang, source: "tcgdex-api", api: true });
+  // 2.5 CDN LimitlessTCG — sets JP non référencés par tcgdex (M2a, M3, M6a, SV11B…).
+  //     On teste chaque code de rareté ; isImage() retient l'URL qui répond.
+  const lnum = parseInt(num, 10);
+  if (card.lang === "JP" && !isNaN(lnum)) {
+    for (const v of LTCG_VARIANTS)
+      list.push({ url: `https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/${setCode}/${setCode}_${lnum}_${v}_JP_LG.png`, lang: "ja", source: "limitless", api: false });
+  }
   // 3. pkmcards.fr (FR uniquement, sets connus)
   if (card.lang === "FR" && PKM[setCode]) {
     const m = PKM[setCode];
