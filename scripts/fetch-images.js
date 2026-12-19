@@ -143,8 +143,15 @@ async function main() {
   // dans l'app). Objectif : illustration native correcte partout, et remplacer les
   // `img` codés en dur qui renvoient un dos (pokemontcg sur sets récents). Si tcgdex
   // échoue, aucune entrée n'est écrite → l'app retombe sur `img` comme avant.
-  const cards = CLASSEUR.filter(c => c.tcgdex);
-  console.log(`${cards.length} cartes à résoudre (sur ${CLASSEUR.length})`);
+  // Cartes possédées/gradées : on les résout aussi (leur id tcgdex est dans GRADING_META),
+  // pour que l'onglet « Cartes gradées » ait une illustration fiable côté serveur.
+  const OWNED = evalLiteral(html, "DEFAULT_OWNED");
+  const META = evalLiteral(html, "GRADING_META");
+  const ownedCards = OWNED
+    .map(c => ({ id: c.id, name: c.name, lang: c.lang || "EN", tcgdex: META[c.id] && META[c.id].tcgdex }))
+    .filter(c => c.tcgdex);
+  const cards = [...CLASSEUR.filter(c => c.tcgdex), ...ownedCards];
+  console.log(`${cards.length} cartes à résoudre (${CLASSEUR.filter(c => c.tcgdex).length} classeur + ${ownedCards.length} possédées)`);
 
   let prev = {};
   try { prev = JSON.parse(fs.readFileSync(OUT, "utf8")).cards || {}; } catch {}

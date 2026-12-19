@@ -858,7 +858,7 @@ const GRADING_META = {
   "o6":  { ptcgioQ:'set.id:base2 number:11' },
   "o8":  { ptcgioQ:'set.id:base2 number:54' },
   "o27": { img:"https://images.pokemontcg.io/base1/8_hires.png", grade:"PSA 9-10 visé", ptcgioQ:'set.id:base1 number:8' },
-  "o28": { img:"https://assets.tcgdex.net/ja/swsh/S-P/208/high.webp", grade:"PSA 10 visé" },};
+  "o28": { tcgdex:"S-P-208", grade:"PSA 10 visé" },};
 
 // ── Classeur ──────────────────────────────────────────────────────────────────
 // img = URL directe confirmée (JP/EN vintage/SV EN) · tcgdex = "SETCODE-num" (résolu via API TCGdex dans la langue
@@ -1287,9 +1287,12 @@ function useCardImages(cards) {
   const images = {};
   for (const c of cards) {
     if (overrides[c.id]) { images[c.id] = { url: overrides[c.id], override: true }; continue; }
-    if (c.img) { images[c.id] = { url: c.img }; continue; }
+    // img codé en dur prioritaire — SAUF `imgStopgap` (photo provisoire) : pour celle-ci
+    // on préfère l'image serveur si elle existe, afin de basculer auto sur le scan natif.
+    if (c.img && !c.imgStopgap) { images[c.id] = { url: c.img }; continue; }
     const srv = serverImages && serverImages[c.id];
     if (srv && srv.url) { images[c.id] = { url: srv.url, fallbackEn: c.lang !== "EN" && srv.lang === "en" }; continue; }
+    if (c.img) { images[c.id] = { url: c.img }; continue; } // repli stopgap : photo si pas encore de scan serveur
     images[c.id] = (cache[c.id] && cache[c.id].sig === sig(c)) ? cache[c.id].data : undefined; // undefined = en cours de chargement (ou cache obsolète)
   }
   return { images, setOverride };
