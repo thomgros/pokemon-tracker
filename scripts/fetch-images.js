@@ -139,9 +139,10 @@ async function resolve(card) {
 async function main() {
   const html = fs.readFileSync(HTML, "utf8");
   const CLASSEUR = evalLiteral(html, "CLASSEUR_CARDS");
-  // On résout les cartes qui ont un code tcgdex et PAS d'image codée en dur
-  // (celles-là s'appuient sur la cascade live et peuvent tomber en repli EN).
-  const cards = CLASSEUR.filter(c => c.tcgdex && !c.img);
+  // On résout les cartes qui ont un code tcgdex et PAS d'image codée en dur —
+  // sauf les `imgStopgap` (photo provisoire) qu'on continue de tenter côté tcgdex :
+  // dès que le set y apparaît, images.json (prioritaire sur `img`) bascule sur le scan natif.
+  const cards = CLASSEUR.filter(c => c.tcgdex && (!c.img || c.imgStopgap));
   console.log(`${cards.length} cartes à résoudre (sur ${CLASSEUR.length})`);
 
   let prev = {};
