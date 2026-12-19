@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T11:31:47.895Z",
-  "count": 65,
+  "generatedAt": "2026-12-19T11:45:12.796Z",
+  "count": 86,
   "cards": {
     "c57": {
       "url": "https://assets.tcgdex.net/fr/me/me04/055/high.webp",
@@ -11,6 +11,56 @@
       "url": "https://assets.tcgdex.net/fr/me/me04/095/high.webp",
       "lang": "fr",
       "source": "tcgdex-api"
+    },
+    "c18": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_145_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c19": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_194_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c20": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_207_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c22": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_16_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c23": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_61_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c24": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_103_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c25": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_84_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c26": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_92_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c27": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_81_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c28": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M3/M3_21_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
     },
     "c30": {
       "url": "https://assets.tcgdex.net/ja/M/M4/113/high.webp",
@@ -26,6 +76,16 @@
       "url": "https://assets.tcgdex.net/ja/M/M4/071/high.webp",
       "lang": "ja",
       "source": "tcgdex-cdn"
+    },
+    "c34": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_69_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c35": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/SV11B/SV11B_151_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
     },
     "c36": {
       "url": "https://assets.tcgdex.net/ja/SV/SV4K/067/high.webp",
@@ -127,6 +187,11 @@
       "lang": "en",
       "source": "tcgdex-api"
     },
+    "c83": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M2a/M2a_36_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
     "c84": {
       "url": "https://assets.tcgdex.net/ja/SV/SV2a/172/high.webp",
       "lang": "ja",
@@ -206,6 +271,46 @@
       "url": "https://assets.tcgdex.net/en/me/me05/008/high.webp",
       "lang": "en",
       "source": "tcgdex-api"
+    },
+    "c142": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_118_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c143": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_9_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c144": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_15_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c145": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_43_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c146": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_40_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c147": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_23_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c148": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_29_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
+    },
+    "c149": {
+      "url": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/tpc/M6a/M6a_41_R_JP_LG.png",
+      "lang": "ja",
+      "source": "limitless"
     },
     "c153": {
       "url": "https://assets.tcgdex.net/en/me/me05/048/high.webp",
