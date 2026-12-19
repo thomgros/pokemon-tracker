@@ -432,6 +432,10 @@ const rawChartData = entry => {
 // une tendance indicative quand aucune source de prix ne suit la carte (Méga FR…).
 // Ce ne sont PAS des prix réels enregistrés — l'UI l'affiche comme « estimation ».
 const parseValue = s => parseFloat((s || "0").replace(/[^0-9.]/g, "")) || 0;
+// Cote € "réelle" d'une entrée prices.json : CardMarket d'abord, sinon RAW. null si absent.
+const realEur = entry => { if (!entry) return null; if (entry.cm != null) return Math.round(entry.cm); return rawEur(entry); };
+// € d'une carte pour tri/affichage : cote réelle (prices.json) si dispo, sinon estimation `value`.
+const cardEur = (card, prices) => { const r = realEur(prices && prices[String(card.id)]); return r != null ? r : (parseValue(card.value) || 0); };
 const MONTHS_FR = ["Jan","Fév","Mar","Avr","Mai","Juin","Juil","Août","Sep","Oct","Nov","Déc"];
 const hashStr = s => { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; };
 const estValueHistory = card => {
@@ -1545,17 +1549,18 @@ function BinderView({ cards, color }) {
     }
   }, [selected && selected.id]);
 
-  const parseVal = s => parseFloat((s || "0").replace(/[^0-9.]/g, "")) || 0;
-  // Tri global par cote : toute la langue triée best-first, puis paginée (pas de
-  // regroupement par set — on veut voir les meilleures cartes d'affilée).
-  const sorted = [...cards].sort((a, b) => parseVal(b.value) - parseVal(a.value));
+  // Tri global par cote réelle (CardMarket/RAW de prices.json), sinon estimation `value` ;
+  // best-first, puis paginé (pas de regroupement par set — meilleures cartes d'affilée).
+  const pe = c => cardEur(c, prices);
+  const fmtEur = n => (n > 0 ? `${n}€` : "–");
+  const sorted = [...cards].sort((a, b) => pe(b) - pe(a));
   const setPages = [];
   for (let i = 0; i < sorted.length; i += BINDER_PAGE_SIZE) {
     const slice = sorted.slice(i, i + BINDER_PAGE_SIZE);
-    const hi = slice[0]?.value || "", lo = slice[slice.length - 1]?.value || "";
+    const hi = fmtEur(pe(slice[0])), lo = fmtEur(pe(slice[slice.length - 1]));
     setPages.push({
       setName: "Triées par cote",
-      range: hi && lo ? (hi === lo ? hi : `${hi} → ${lo}`) : (hi || lo || ""),
+      range: hi === lo ? hi : `${hi} → ${lo}`,
       cards: slice,
       totalInSet: sorted.length,
     });
@@ -1681,7 +1686,7 @@ function BinderView({ cards, color }) {
               </div>
             </div>
           </div>
-          <EconoStrip card={selected} rawEntry={prices?.[selected.id]} store={purchase} onSetPurchase={setP} color={color} estimate={parseVal(selected.value) || undefined} />
+          <EconoStrip card={selected} rawEntry={prices?.[selected.id]} store={purchase} onSetPurchase={setP} color={color} estimate={parseValue(selected.value) || undefined} />
           {/* Valeurs gradées PSA (si connues via PriceCharting) */}
           {(() => {
             const e = prices?.[selected.id];
@@ -1719,7 +1724,7 @@ function BinderView({ cards, color }) {
           {/* Courbe : tes points manuels → RAW auto réel → estimation 6 mois */}
           {(() => {
             const manual = (valHist[selected.id] || []).map(p => ({ date: p.t.slice(5), raw: p.v }));
-            const est = parseVal(selected.value);
+            const est = parseValue(selected.value);
             const auto = rawChartData(prices?.[selected.id]);
             let cd = null, kind = "estimation", col = "#f59e0b", label = "Valeur";
             if (manual.length >= 2) { cd = manual; kind = "valeur (saisie)"; col = "#a855f7"; }

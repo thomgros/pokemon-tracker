@@ -147,6 +147,31 @@ async function fetchPTCG(q) {
   return { cm: round2(cm), tcg: eur(tcgUsd), cmUrl };
 }
 
+// ── TCGdex : CardMarket € (trend) + TCGplayer (USD→€) par id tcgdex ───────────
+// Même source que le skill `card-price` : api.tcgdex.net renvoie pricing.cardmarket
+// (euros natifs) et pricing.tcgplayer[variant].marketPrice (USD). Couvre les sets
+// que pokemontcg.io ne connaît pas encore (ex. 30th) tant que tcgdex les référence.
+async function fetchTCGdex(tcgId) {
+  const r = await fetch(`https://api.tcgdex.net/v2/en/cards/${encodeURIComponent(tcgId)}`,
+    { signal: AbortSignal.timeout(20000), headers: { Accept: "application/json", "User-Agent": "poke-tracker/1.0 (+github.com/thomgros/pokemon-tracker)" } });
+  if (r.status !== 200) throw new Error("TCGdex HTTP " + r.status);
+  const j = await r.json();
+  const pr = j.pricing || {};
+  // CardMarket € (trend > avg > avg7 > avg30)
+  let cm = null;
+  if (pr.cardmarket) { const c = pr.cardmarket; cm = c.trend ?? c.avg ?? c.avg7 ?? c.avg30 ?? null; }
+  // TCGplayer USD → meilleure variante avec marketPrice → €
+  let tcgUsd = null;
+  if (pr.tcgplayer) {
+    const v = pr.tcgplayer;
+    const order = ["holofoil", "normal", "reverse-holofoil", "1st-edition-holofoil", "1st-edition-normal"];
+    const pick = order.map(k => v[k]).find(x => x && x.marketPrice != null)
+      || Object.values(v).find(x => x && x.marketPrice != null) || null;
+    if (pick) tcgUsd = pick.marketPrice;
+  }
+  return { cm: round2(cm), tcg: eur(tcgUsd) };
+}
+
 async function main() {
   const src = fs.readFileSync(HTML, "utf8");
   // Historique RAW réel accumulé d'un run à l'autre (1 pt/jour). On purge les points
@@ -171,7 +196,8 @@ async function main() {
     id: c._id, name: c.fullName || c.name,
     q: cardQuery(c, META),
     ptcg: c.ptcgioQ || (META[c.id] && META[c.id].ptcgioQ) || null,
-  })).filter(j => j.q || j.ptcg);
+    td: c.tcgdex || (META[c.id] && META[c.id].tcgdex) || null,
+  })).filter(j => j.q || j.ptcg || j.td);
   const list = sample ? jobs.slice(0, sample) : jobs;
   console.log(`${jobs.length} cartes résolvables / ${all.length}${validate ? " · MODE VALIDATION" : ""}${PTCG_KEY ? " · clé PTCG ✓" : " · PTCG sans clé"}`);
 
@@ -207,6 +233,20 @@ async function main() {
         } catch (e) { if (validate) console.log(`  ~ ${j.id} PTCG — ${e.message}`); }
         // Sans clé API, pokemontcg.io limite à ~30 req/min → on espace à ~2 s.
         await sleep(PTCG_KEY ? 300 : 2100);
+      }
+
+      // ── TCGdex : complète CardMarket € / TCGplayer € par id tcgdex ──
+      // (comble les cartes sans source PriceCharting/pokemontcg.io, ex. set 30th)
+      if (j.td && (!entry || entry.cm == null || entry.tcg == null)) {
+        try {
+          const p = await fetchTCGdex(j.td);
+          if (p && (p.cm != null || p.tcg != null)) {
+            if (!entry) entry = { currency: "EUR", ts: Date.now() };
+            if (entry.cm == null && p.cm != null) { entry.cm = p.cm; entry.cmSource = "tcgdex"; cmN++; }
+            if (entry.tcg == null && p.tcg != null) { entry.tcg = p.tcg; tcgN++; }
+          }
+        } catch (e) { if (validate) console.log(`  ~ ${j.id} TCGdex — ${e.message}`); }
+        await sleep(350);
       }
 
       if (!entry) { miss++; if (validate) console.log(`  ✗ ${j.id} "${j.q || j.ptcg}" — aucune source`); await sleep(250); continue; }
