@@ -88,7 +88,7 @@ function cardQuery(card, meta) {
 
 // ── Réseau ───────────────────────────────────────────────────────────────────
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-async function fetchText(url, tries = 2) {
+async function fetchText(url, tries = 1) {
   let last;
   for (let i = 0; i < tries; i++) {
     try {
@@ -203,15 +203,19 @@ async function main() {
 
   const out = {};
   let ok = 0, miss = 0, err = 0, cmN = 0, tcgN = 0;
+  // Coupe-circuit PriceCharting : s'il échoue en rafale (site down/bloqué), on
+  // arrête de l'interroger pour ne pas faire traîner le run des dizaines de minutes.
+  let pcFails = 0, pcDown = false;
   for (const j of list) {
     try {
       let entry = null;
 
       // ── PriceCharting : RAW + PSA 9/10 (isolé : un échec ne doit pas priver
       //    la carte des sources pokemontcg.io / TCGdex qui suivent) ──
-      if (j.q) {
+      if (j.q && !pcDown) {
         try {
           const r = await resolve(j.q);
+          pcFails = 0;
           if (r) {
             const raw = priceUSD(r.body, "used_price"), g9 = priceUSD(r.body, "complete_price"), p10 = priceUSD(r.body, "new_price");
             // Garde-fou cohérence : le RAW ne doit pas dépasser le PSA 9, ni le PSA 9 le PSA 10.
@@ -220,7 +224,10 @@ async function main() {
             if (raw != null && !incoherent) entry = { raw: eur(raw), psa9: eur(g9), psa10: eur(p10), currency: "EUR", source: "pricecharting", url: r.url.split("?")[0], ts: Date.now() };
             else if (incoherent && validate) console.log(`  ⚠ ${j.id} "${j.q}" — prix incohérents ignorés (raw ${raw} / psa9 ${g9} / psa10 ${p10})`);
           }
-        } catch (e) { if (validate) console.log(`  ~ ${j.id} PriceCharting — ${e.message}`); }
+        } catch (e) {
+          if (++pcFails >= 8 && !pcDown) { pcDown = true; console.log("⚠ PriceCharting injoignable (8 échecs d'affilée) — désactivé pour ce run"); }
+          if (validate) console.log(`  ~ ${j.id} PriceCharting — ${e.message}`);
+        }
       }
 
       // ── pokemontcg.io : CardMarket € + TCGplayer € ──
