@@ -139,10 +139,11 @@ async function resolve(card) {
 async function main() {
   const html = fs.readFileSync(HTML, "utf8");
   const CLASSEUR = evalLiteral(html, "CLASSEUR_CARDS");
-  // On résout les cartes qui ont un code tcgdex et PAS d'image codée en dur —
-  // sauf les `imgStopgap` (photo provisoire) qu'on continue de tenter côté tcgdex :
-  // dès que le set y apparaît, images.json (prioritaire sur `img`) bascule sur le scan natif.
-  const cards = CLASSEUR.filter(c => c.tcgdex && (!c.img || c.imgStopgap));
+  // On résout TOUTE carte ayant un id tcgdex (images.json est prioritaire sur `img`
+  // dans l'app). Objectif : illustration native correcte partout, et remplacer les
+  // `img` codés en dur qui renvoient un dos (pokemontcg sur sets récents). Si tcgdex
+  // échoue, aucune entrée n'est écrite → l'app retombe sur `img` comme avant.
+  const cards = CLASSEUR.filter(c => c.tcgdex);
   console.log(`${cards.length} cartes à résoudre (sur ${CLASSEUR.length})`);
 
   let prev = {};
