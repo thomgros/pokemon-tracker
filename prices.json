@@ -1,75 +1,149 @@
 {
-  "generatedAt": "2026-12-21T12:48:35.626Z",
-  "count": 49,
+  "generatedAt": "2026-12-22T12:35:42.117Z",
+  "count": 58,
   "cards": {
-    "23": {
+    "24": {
       "currency": "EUR",
-      "ts": 1797857259668,
-      "cm": 48.77,
-      "tcg": 16.87,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-7",
-      "raw": 48.77,
+      "ts": 1797942891256,
+      "cm": 22.82,
+      "tcg": 45.96,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-6",
+      "raw": 22.82,
       "source": "cardmarket",
       "history": [
         {
-          "t": "2026-12-20",
-          "raw": 48.77
-        },
-        {
-          "t": "2026-12-21",
-          "raw": 48.77
+          "t": "2026-12-22",
+          "raw": 22.82
         }
       ]
     },
-    "26": {
+    "25": {
       "currency": "EUR",
-      "ts": 1797857276080,
-      "cm": 471.57,
-      "tcg": 109.57,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-1",
-      "raw": 471.57,
+      "ts": 1797942897455,
+      "cm": 17.07,
+      "tcg": 35.84,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-12",
+      "raw": 17.07,
       "source": "cardmarket",
       "history": [
         {
-          "t": "2026-12-19",
-          "raw": 471.57
-        },
-        {
-          "t": "2026-12-20",
-          "raw": 471.57
-        },
-        {
-          "t": "2026-12-21",
-          "raw": 471.57
+          "t": "2026-12-22",
+          "raw": 17.07
         }
       ]
     },
-    "41": {
+    "28": {
       "currency": "EUR",
-      "ts": 1797857313274,
-      "cm": 255.08,
-      "tcg": 476.56,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base5-3",
-      "raw": 255.08,
+      "ts": 1797942905148,
+      "cm": 28.04,
+      "tcg": 155.88,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-8",
+      "raw": 28.04,
       "source": "cardmarket",
       "history": [
         {
-          "t": "2026-12-20",
-          "raw": 255.08
-        },
+          "t": "2026-12-22",
+          "raw": 28.04
+        }
+      ]
+    },
+    "31": {
+      "currency": "EUR",
+      "ts": 1797942913114,
+      "cm": 100.38,
+      "tcg": 310.5,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-3",
+      "raw": 100.38,
+      "source": "cardmarket",
+      "history": [
         {
-          "t": "2026-12-21",
-          "raw": 255.08
+          "t": "2026-12-22",
+          "raw": 100.38
+        }
+      ]
+    },
+    "32": {
+      "currency": "EUR",
+      "ts": 1797942915998,
+      "cm": 41.29,
+      "tcg": 250.5,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-4",
+      "raw": 41.29,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 41.29
+        }
+      ]
+    },
+    "33": {
+      "currency": "EUR",
+      "ts": 1797942918636,
+      "cm": 25.16,
+      "tcg": 96.92,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-8",
+      "raw": 25.16,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 25.16
+        }
+      ]
+    },
+    "35": {
+      "currency": "EUR",
+      "ts": 1797942923708,
+      "cm": 46.12,
+      "tcg": 180.89,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-12",
+      "raw": 46.12,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 46.12
+        }
+      ]
+    },
+    "36": {
+      "currency": "EUR",
+      "ts": 1797942926339,
+      "cm": 28.61,
+      "tcg": 182.78,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-15",
+      "raw": 28.61,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 28.61
+        }
+      ]
+    },
+    "40": {
+      "currency": "EUR",
+      "ts": 1797942937239,
+      "cm": 42.71,
+      "tcg": 65.41,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base5-13",
+      "raw": 42.71,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 42.71
         }
       ]
     },
     "c01": {
       "currency": "EUR",
-      "ts": 1797856722379,
-      "cm": 1.89,
+      "ts": 1797942365592,
+      "cm": 1.88,
       "cmSource": "tcgdex",
-      "tcg": 1.19,
-      "raw": 1.89,
+      "tcg": 1.11,
+      "raw": 1.88,
       "source": "cardmarket",
       "history": [
         {
@@ -83,16 +157,20 @@
         {
           "t": "2026-12-21",
           "raw": 1.89
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.88
         }
       ]
     },
     "c08": {
       "currency": "EUR",
-      "ts": 1797856757864,
-      "cm": 7.45,
+      "ts": 1797942403554,
+      "cm": 6.92,
       "cmSource": "tcgdex",
-      "tcg": 9.7,
-      "raw": 7.45,
+      "tcg": 9.83,
+      "raw": 6.92,
       "source": "cardmarket",
       "history": [
         {
@@ -106,16 +184,20 @@
         {
           "t": "2026-12-21",
           "raw": 7.45
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 6.92
         }
       ]
     },
     "c60": {
       "currency": "EUR",
-      "ts": 1797856771944,
-      "cm": 2.04,
+      "ts": 1797942418575,
+      "cm": 1.89,
       "cmSource": "tcgdex",
-      "tcg": 1.37,
-      "raw": 2.04,
+      "tcg": 1.32,
+      "raw": 1.89,
       "source": "cardmarket",
       "history": [
         {
@@ -129,31 +211,16 @@
         {
           "t": "2026-12-21",
           "raw": 2.04
-        }
-      ]
-    },
-    "c16": {
-      "currency": "EUR",
-      "ts": 1797856790688,
-      "cm": 0.33,
-      "tcg": 0.28,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv5-51",
-      "raw": 0.33,
-      "source": "cardmarket",
-      "history": [
-        {
-          "t": "2026-12-20",
-          "raw": 0.33
         },
         {
-          "t": "2026-12-21",
-          "raw": 0.33
+          "t": "2026-12-22",
+          "raw": 1.89
         }
       ]
     },
     "c41": {
       "currency": "EUR",
-      "ts": 1797856881375,
+      "ts": 1797942527145,
       "cm": 45.78,
       "cmSource": "tcgdex",
       "tcg": 514.96,
@@ -171,15 +238,19 @@
         {
           "t": "2026-12-21",
           "raw": 45.78
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 45.78
         }
       ]
     },
     "c42": {
       "currency": "EUR",
-      "ts": 1797856884109,
+      "ts": 1797942530585,
       "cm": 0.89,
       "cmSource": "tcgdex",
-      "tcg": 0.51,
+      "tcg": 0.49,
       "raw": 0.89,
       "source": "cardmarket",
       "history": [
@@ -194,16 +265,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.89
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.89
         }
       ]
     },
     "c48": {
       "currency": "EUR",
-      "ts": 1797856898346,
-      "cm": 2.48,
+      "ts": 1797942546604,
+      "cm": 2.5,
       "cmSource": "tcgdex",
-      "tcg": 1.27,
-      "raw": 2.48,
+      "tcg": 1.41,
+      "raw": 2.5,
       "source": "cardmarket",
       "history": [
         {
@@ -217,16 +292,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.48
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.5
         }
       ]
     },
     "c50": {
       "currency": "EUR",
-      "ts": 1797856909884,
-      "cm": 5.76,
+      "ts": 1797942555579,
+      "cm": 5.5,
       "cmSource": "tcgdex",
       "tcg": 2.24,
-      "raw": 5.76,
+      "raw": 5.5,
       "source": "cardmarket",
       "history": [
         {
@@ -240,16 +319,20 @@
         {
           "t": "2026-12-21",
           "raw": 5.76
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 5.5
         }
       ]
     },
     "c62": {
       "currency": "EUR",
-      "ts": 1797856922525,
-      "cm": 0.7,
+      "ts": 1797942568534,
+      "cm": 0.73,
       "cmSource": "tcgdex",
-      "tcg": 0.38,
-      "raw": 0.7,
+      "tcg": 0.39,
+      "raw": 0.73,
       "source": "cardmarket",
       "history": [
         {
@@ -263,16 +346,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.7
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.73
         }
       ]
     },
     "c97": {
       "currency": "EUR",
-      "ts": 1797856935770,
-      "cm": 12.74,
+      "ts": 1797942577291,
+      "cm": 12.48,
       "cmSource": "tcgdex",
-      "tcg": 5.42,
-      "raw": 12.74,
+      "tcg": 5.25,
+      "raw": 12.48,
       "source": "cardmarket",
       "history": [
         {
@@ -286,16 +373,20 @@
         {
           "t": "2026-12-21",
           "raw": 12.74
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 12.48
         }
       ]
     },
     "c63": {
       "currency": "EUR",
-      "ts": 1797856938597,
-      "cm": 4.4,
+      "ts": 1797942580175,
+      "cm": 4.66,
       "cmSource": "tcgdex",
-      "tcg": 3.73,
-      "raw": 4.4,
+      "tcg": 3.8,
+      "raw": 4.66,
       "source": "cardmarket",
       "history": [
         {
@@ -309,16 +400,20 @@
         {
           "t": "2026-12-21",
           "raw": 4.4
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 4.66
         }
       ]
     },
     "c86": {
       "currency": "EUR",
-      "ts": 1797856941332,
-      "cm": 2.75,
+      "ts": 1797942583166,
+      "cm": 2.67,
       "cmSource": "tcgdex",
-      "tcg": 1.62,
-      "raw": 2.75,
+      "tcg": 1.53,
+      "raw": 2.67,
       "source": "cardmarket",
       "history": [
         {
@@ -332,16 +427,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.75
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.67
         }
       ]
     },
     "c67": {
       "currency": "EUR",
-      "ts": 1797856950031,
-      "cm": 3.57,
+      "ts": 1797942592364,
+      "cm": 3.49,
       "cmSource": "tcgdex",
-      "tcg": 1.67,
-      "raw": 3.57,
+      "tcg": 1.68,
+      "raw": 3.49,
       "source": "cardmarket",
       "history": [
         {
@@ -355,16 +454,20 @@
         {
           "t": "2026-12-21",
           "raw": 3.57
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 3.49
         }
       ]
     },
     "c71": {
       "currency": "EUR",
-      "ts": 1797856958353,
-      "cm": 0.63,
+      "ts": 1797942604221,
+      "cm": 0.68,
       "cmSource": "tcgdex",
-      "tcg": 0.65,
-      "raw": 0.63,
+      "tcg": 0.64,
+      "raw": 0.68,
       "source": "cardmarket",
       "history": [
         {
@@ -378,12 +481,16 @@
         {
           "t": "2026-12-21",
           "raw": 0.63
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.68
         }
       ]
     },
     "c75": {
       "currency": "EUR",
-      "ts": 1797856961972,
+      "ts": 1797942608261,
       "cm": 0.04,
       "tcg": 0.16,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-23",
@@ -401,16 +508,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.04
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.04
         }
       ]
     },
     "c76": {
       "currency": "EUR",
-      "ts": 1797856966498,
-      "cm": 1.51,
+      "ts": 1797942613030,
+      "cm": 1.3,
       "cmSource": "tcgdex",
-      "tcg": 1.43,
-      "raw": 1.51,
+      "tcg": 1.5,
+      "raw": 1.3,
       "source": "cardmarket",
       "history": [
         {
@@ -424,30 +535,34 @@
         {
           "t": "2026-12-21",
           "raw": 1.51
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.3
         }
       ]
     },
     "c77": {
       "currency": "EUR",
-      "ts": 1797856969274,
-      "cm": 0.52,
-      "cmSource": "tcgdex",
-      "tcg": 0.44,
-      "raw": 0.52,
+      "ts": 1797942613858,
+      "cm": 0.03,
+      "tcg": 0.12,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv9-139",
+      "raw": 0.03,
       "source": "cardmarket",
       "history": [
         {
-          "t": "2026-12-21",
-          "raw": 0.52
+          "t": "2026-12-22",
+          "raw": 0.03
         }
       ]
     },
     "c100": {
       "currency": "EUR",
-      "ts": 1797857013397,
+      "ts": 1797942663198,
       "cm": 2.36,
       "cmSource": "tcgdex",
-      "tcg": 1.26,
+      "tcg": 1.23,
       "raw": 2.36,
       "source": "cardmarket",
       "history": [
@@ -462,16 +577,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.36
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.36
         }
       ]
     },
     "c101": {
       "currency": "EUR",
-      "ts": 1797857015058,
-      "cm": 0.08,
-      "tcg": 0.15,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-183",
-      "raw": 0.08,
+      "ts": 1797942666654,
+      "cm": 0.05,
+      "cmSource": "tcgdex",
+      "tcg": 0.13,
+      "raw": 0.05,
       "source": "cardmarket",
       "history": [
         {
@@ -485,16 +604,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.08
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.05
         }
       ]
     },
     "c103": {
       "currency": "EUR",
-      "ts": 1797857024174,
-      "cm": 2.11,
-      "cmSource": "tcgdex",
-      "tcg": 2.11,
-      "raw": 2.11,
+      "ts": 1797942670535,
+      "cm": 1.95,
+      "tcg": 2.68,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv3-214",
+      "raw": 1.95,
       "source": "cardmarket",
       "history": [
         {
@@ -508,16 +631,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.11
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.95
         }
       ]
     },
     "c109": {
       "currency": "EUR",
-      "ts": 1797857041313,
-      "cm": 4.85,
+      "ts": 1797942690732,
+      "cm": 4.96,
       "cmSource": "tcgdex",
-      "tcg": 4.77,
-      "raw": 4.85,
+      "tcg": 4.75,
+      "raw": 4.96,
       "source": "cardmarket",
       "history": [
         {
@@ -531,12 +658,16 @@
         {
           "t": "2026-12-21",
           "raw": 4.85
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 4.96
         }
       ]
     },
     "c110": {
       "currency": "EUR",
-      "ts": 1797857044281,
+      "ts": 1797942692891,
       "cm": 0.15,
       "tcg": 0.58,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/pl1-91",
@@ -546,16 +677,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.15
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.15
         }
       ]
     },
     "c111": {
       "currency": "EUR",
-      "ts": 1797857068783,
-      "cm": 2.39,
+      "ts": 1797942697687,
+      "cm": 2.37,
       "cmSource": "tcgdex",
       "tcg": 2.56,
-      "raw": 2.39,
+      "raw": 2.37,
       "source": "cardmarket",
       "history": [
         {
@@ -569,16 +704,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.39
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.37
         }
       ]
     },
     "c119": {
       "currency": "EUR",
-      "ts": 1797857088221,
-      "cm": 2.79,
+      "ts": 1797942713557,
+      "cm": 2.83,
       "cmSource": "tcgdex",
-      "tcg": 2.31,
-      "raw": 2.79,
+      "tcg": 2.24,
+      "raw": 2.83,
       "source": "cardmarket",
       "history": [
         {
@@ -592,12 +731,16 @@
         {
           "t": "2026-12-21",
           "raw": 2.79
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.83
         }
       ]
     },
     "c120": {
       "currency": "EUR",
-      "ts": 1797857088992,
+      "ts": 1797942715203,
       "cm": 0.03,
       "tcg": 0.15,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv9-145",
@@ -607,16 +750,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.03
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.03
         }
       ]
     },
     "c121": {
       "currency": "EUR",
-      "ts": 1797857093591,
-      "cm": 1.57,
-      "cmSource": "tcgdex",
-      "tcg": 0.99,
-      "raw": 1.57,
+      "ts": 1797942717776,
+      "cm": 2.12,
+      "tcg": 0.9,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-138",
+      "raw": 2.12,
       "source": "cardmarket",
       "history": [
         {
@@ -630,16 +777,20 @@
         {
           "t": "2026-12-21",
           "raw": 1.57
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.12
         }
       ]
     },
     "c122": {
       "currency": "EUR",
-      "ts": 1797857105090,
-      "cm": 117.95,
+      "ts": 1797942735665,
+      "cm": 119.83,
       "cmSource": "tcgdex",
-      "tcg": 111.21,
-      "raw": 117.95,
+      "tcg": 111.14,
+      "raw": 119.83,
       "source": "cardmarket",
       "history": [
         {
@@ -653,16 +804,20 @@
         {
           "t": "2026-12-21",
           "raw": 117.95
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 119.83
         }
       ]
     },
     "c127": {
       "currency": "EUR",
-      "ts": 1797857120409,
-      "cm": 1.59,
-      "tcg": 1.59,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh6-97",
-      "raw": 1.59,
+      "ts": 1797942750946,
+      "cm": 1.45,
+      "cmSource": "tcgdex",
+      "tcg": 1.79,
+      "raw": 1.45,
       "source": "cardmarket",
       "history": [
         {
@@ -676,16 +831,20 @@
         {
           "t": "2026-12-21",
           "raw": 1.59
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.45
         }
       ]
     },
     "c132": {
       "currency": "EUR",
-      "ts": 1797857158190,
-      "cm": 25.43,
-      "tcg": 19.44,
-      "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-211",
-      "raw": 25.43,
+      "ts": 1797942779063,
+      "cm": 39.9,
+      "cmSource": "tcgdex",
+      "tcg": 15.91,
+      "raw": 39.9,
       "source": "cardmarket",
       "history": [
         {
@@ -699,12 +858,16 @@
         {
           "t": "2026-12-21",
           "raw": 25.43
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 39.9
         }
       ]
     },
     "c133": {
       "currency": "EUR",
-      "ts": 1797857160721,
+      "ts": 1797942782024,
       "cm": 20.91,
       "tcg": 12.17,
       "cmUrl": "https://prices.pokemontcg.io/cardmarket/swsh1-212",
@@ -722,16 +885,35 @@
         {
           "t": "2026-12-21",
           "raw": 20.91
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 20.91
+        }
+      ]
+    },
+    "c135": {
+      "currency": "EUR",
+      "ts": 1797942791967,
+      "cm": 1.96,
+      "tcg": 5.69,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/sv4pt5-150",
+      "raw": 1.96,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 1.96
         }
       ]
     },
     "c136": {
       "currency": "EUR",
-      "ts": 1797857171830,
-      "cm": 2.92,
+      "ts": 1797942794540,
+      "tcg": 2.07,
+      "cm": 2.91,
       "cmSource": "tcgdex",
-      "tcg": 2.27,
-      "raw": 2.92,
+      "raw": 2.91,
       "source": "cardmarket",
       "history": [
         {
@@ -745,16 +927,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.92
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.91
         }
       ]
     },
     "c150": {
       "currency": "EUR",
-      "ts": 1797857180055,
-      "cm": 8.8,
+      "ts": 1797942805465,
+      "cm": 8.68,
       "cmSource": "tcgdex",
-      "tcg": 4.75,
-      "raw": 8.8,
+      "tcg": 5,
+      "raw": 8.68,
       "source": "cardmarket",
       "history": [
         {
@@ -768,16 +954,20 @@
         {
           "t": "2026-12-21",
           "raw": 8.8
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 8.68
         }
       ]
     },
     "c151": {
       "currency": "EUR",
-      "ts": 1797857182894,
-      "cm": 0.83,
+      "ts": 1797942808442,
+      "cm": 0.84,
       "cmSource": "tcgdex",
-      "tcg": 0.59,
-      "raw": 0.83,
+      "tcg": 0.56,
+      "raw": 0.84,
       "source": "cardmarket",
       "history": [
         {
@@ -791,15 +981,19 @@
         {
           "t": "2026-12-21",
           "raw": 0.83
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.84
         }
       ]
     },
     "c152": {
       "currency": "EUR",
-      "ts": 1797857185676,
+      "ts": 1797942811539,
       "cm": 7.33,
       "cmSource": "tcgdex",
-      "tcg": 5.99,
+      "tcg": 5.92,
       "raw": 7.33,
       "source": "cardmarket",
       "history": [
@@ -814,16 +1008,20 @@
         {
           "t": "2026-12-21",
           "raw": 7.33
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 7.33
         }
       ]
     },
     "c156": {
       "currency": "EUR",
-      "ts": 1797857190661,
-      "cm": 1,
+      "ts": 1797942818332,
+      "cm": 0.99,
       "cmSource": "tcgdex",
-      "tcg": 0.79,
-      "raw": 1,
+      "tcg": 0.87,
+      "raw": 0.99,
       "source": "cardmarket",
       "history": [
         {
@@ -837,16 +1035,20 @@
         {
           "t": "2026-12-21",
           "raw": 1
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.99
         }
       ]
     },
     "c157": {
       "currency": "EUR",
-      "ts": 1797857193536,
-      "cm": 1,
+      "ts": 1797942821215,
+      "cm": 1.01,
       "cmSource": "tcgdex",
-      "tcg": 0.68,
-      "raw": 1,
+      "tcg": 0.75,
+      "raw": 1.01,
       "source": "cardmarket",
       "history": [
         {
@@ -860,16 +1062,20 @@
         {
           "t": "2026-12-21",
           "raw": 1
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.01
         }
       ]
     },
     "c158": {
       "currency": "EUR",
-      "ts": 1797857196356,
-      "cm": 3.6,
+      "ts": 1797942824076,
+      "cm": 3.65,
       "cmSource": "tcgdex",
-      "tcg": 2.77,
-      "raw": 3.6,
+      "tcg": 2.79,
+      "raw": 3.65,
       "source": "cardmarket",
       "history": [
         {
@@ -891,16 +1097,20 @@
         {
           "t": "2026-12-21",
           "raw": 3.6
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 3.65
         }
       ]
     },
     "c159": {
       "currency": "EUR",
-      "ts": 1797857199145,
-      "cm": 0.6,
+      "ts": 1797942826950,
+      "cm": 0.61,
       "cmSource": "tcgdex",
       "tcg": 0.52,
-      "raw": 0.6,
+      "raw": 0.61,
       "source": "cardmarket",
       "history": [
         {
@@ -918,16 +1128,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.6
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.61
         }
       ]
     },
     "c166": {
       "currency": "EUR",
-      "ts": 1797857203782,
-      "cm": 3.22,
+      "ts": 1797942831903,
+      "cm": 3.24,
       "cmSource": "tcgdex",
-      "tcg": 2.05,
-      "raw": 3.22,
+      "tcg": 2.16,
+      "raw": 3.24,
       "source": "cardmarket",
       "history": [
         {
@@ -941,16 +1155,20 @@
         {
           "t": "2026-12-21",
           "raw": 3.22
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 3.24
         }
       ]
     },
     "c175": {
       "currency": "EUR",
-      "ts": 1797857209670,
-      "cm": 3.07,
+      "ts": 1797942838357,
+      "cm": 3.05,
       "cmSource": "tcgdex",
-      "tcg": 1.19,
-      "raw": 3.07,
+      "tcg": 1.13,
+      "raw": 3.05,
       "source": "cardmarket",
       "history": [
         {
@@ -964,15 +1182,19 @@
         {
           "t": "2026-12-21",
           "raw": 3.07
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 3.05
         }
       ]
     },
     "c176": {
       "currency": "EUR",
-      "ts": 1797857210302,
+      "ts": 1797942839037,
       "cm": 0.07,
       "cmSource": "tcgdex",
-      "tcg": 0.17,
+      "tcg": 0.16,
       "raw": 0.07,
       "source": "cardmarket",
       "history": [
@@ -987,16 +1209,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.07
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.07
         }
       ]
     },
     "c177": {
       "currency": "EUR",
-      "ts": 1797857210931,
-      "cm": 0.41,
+      "ts": 1797942839715,
+      "cm": 0.42,
       "cmSource": "tcgdex",
-      "tcg": 0.28,
-      "raw": 0.41,
+      "tcg": 0.4,
+      "raw": 0.42,
       "source": "cardmarket",
       "history": [
         {
@@ -1010,16 +1236,20 @@
         {
           "t": "2026-12-21",
           "raw": 0.41
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 0.42
         }
       ]
     },
     "c178": {
       "currency": "EUR",
-      "ts": 1797857211548,
-      "cm": 0.99,
+      "ts": 1797942840404,
+      "cm": 1.02,
       "cmSource": "tcgdex",
-      "tcg": 0.72,
-      "raw": 0.99,
+      "tcg": 0.7,
+      "raw": 1.02,
       "source": "cardmarket",
       "history": [
         {
@@ -1033,15 +1263,19 @@
         {
           "t": "2026-12-21",
           "raw": 0.99
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 1.02
         }
       ]
     },
     "c180": {
       "currency": "EUR",
-      "ts": 1797857212826,
+      "ts": 1797942841940,
       "cm": 2.45,
       "cmSource": "tcgdex",
-      "tcg": 1.39,
+      "tcg": 1.61,
       "raw": 2.45,
       "source": "cardmarket",
       "history": [
@@ -1056,16 +1290,20 @@
         {
           "t": "2026-12-21",
           "raw": 2.45
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 2.45
         }
       ]
     },
     "c181": {
       "currency": "EUR",
-      "ts": 1797857213445,
-      "cm": 6.91,
+      "ts": 1797942842639,
+      "cm": 6.08,
       "cmSource": "tcgdex",
-      "tcg": 4.2,
-      "raw": 6.91,
+      "tcg": 4.26,
+      "raw": 6.08,
       "source": "cardmarket",
       "history": [
         {
@@ -1079,15 +1317,19 @@
         {
           "t": "2026-12-21",
           "raw": 6.91
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 6.08
         }
       ]
     },
     "o2": {
       "currency": "EUR",
-      "ts": 1797857219585,
+      "ts": 1797942850271,
       "cm": 30.61,
       "cmSource": "tcgdex",
-      "tcg": 27.31,
+      "tcg": 27.79,
       "raw": 30.61,
       "source": "cardmarket",
       "history": [
@@ -1102,6 +1344,55 @@
         {
           "t": "2026-12-21",
           "raw": 30.61
+        },
+        {
+          "t": "2026-12-22",
+          "raw": 30.61
+        }
+      ]
+    },
+    "o24": {
+      "currency": "EUR",
+      "ts": 1797942863888,
+      "cm": 44.11,
+      "tcg": 87.3,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base3-1",
+      "raw": 44.11,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 44.11
+        }
+      ]
+    },
+    "o8": {
+      "currency": "EUR",
+      "ts": 1797942872274,
+      "cm": 1.4,
+      "tcg": 6.86,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base2-54",
+      "raw": 1.4,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 1.4
+        }
+      ]
+    },
+    "o26": {
+      "currency": "EUR",
+      "ts": 1797942877962,
+      "cm": 4184.6,
+      "tcg": 878.28,
+      "cmUrl": "https://prices.pokemontcg.io/cardmarket/base1-4",
+      "raw": 4184.6,
+      "source": "cardmarket",
+      "history": [
+        {
+          "t": "2026-12-22",
+          "raw": 4184.6
         }
       ]
     }
